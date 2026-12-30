@@ -1,0 +1,359 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="670" viewBox="0 0 840 670">
+  <defs>
+    
+    <linearGradient id="lineOrange" gradientUnits="userSpaceOnUse" x1="36" y1="0" x2="804" y2="0">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.78" />
+      <stop offset="45%" stop-color="#f97316" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0.02" />
+    </linearGradient>
+
+    <linearGradient id="lineCyan" gradientUnits="userSpaceOnUse" x1="36" y1="0" x2="804" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.78" />
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.02" />
+    </linearGradient>
+
+    <linearGradient id="lineYellow" gradientUnits="userSpaceOnUse" x1="36" y1="0" x2="804" y2="0">
+      <stop offset="0%" stop-color="#facc15" stop-opacity="0.78" />
+      <stop offset="45%" stop-color="#facc15" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#facc15" stop-opacity="0.02" />
+    </linearGradient>
+
+    <linearGradient id="lineGreen" gradientUnits="userSpaceOnUse" x1="36" y1="0" x2="804" y2="0">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.78" />
+      <stop offset="45%" stop-color="#10b981" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.02" />
+    </linearGradient>
+
+    
+    <linearGradient id="pyBorder" gradientUnits="userSpaceOnUse" x1="63" y1="70" x2="121" y2="128">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#facc15" />
+    </linearGradient>
+
+    <linearGradient id="ijBorder" gradientUnits="userSpaceOnUse" x1="391" y1="70" x2="449" y2="128">
+      <stop offset="0%" stop-color="#fe2857" />
+      <stop offset="50%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#087cfa" />
+    </linearGradient>
+
+    
+    <filter id="iconGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="tileGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  
+  <rect x="1" y="1" width="838" height="668" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace">
+
+    
+    
+    <g fill="none" stroke="#f97316" stroke-linecap="round" stroke-linejoin="round">
+      <g filter="url(#iconGlow)" stroke-width="2.4">
+        <animate attributeName="opacity" values="0.32;0.95;0.32" dur="3.2s" begin="0s" repeatCount="indefinite" />
+        <rect x="35" y="27" width="22" height="21" rx="4.5" />
+        <path d="M 42 33.5 L 38.5 37.5 L 42 41.5" />
+        <path d="M 47.2 32.5 L 44.8 42.5" />
+        <path d="M 50 33.5 L 53.5 37.5 L 50 41.5" />
+      </g>
+      <rect x="35" y="27" width="22" height="21" rx="4.5" stroke="#fb923c" stroke-width="1.5" fill="#f97316" fill-opacity="0.08" />
+      <path d="M 42 33.5 L 38.5 37.5 L 42 41.5" stroke="#fdba74" stroke-width="1.5" />
+      <path d="M 47.2 32.5 L 44.8 42.5" stroke="#f97316" stroke-width="1.4" />
+      <path d="M 50 33.5 L 53.5 37.5 L 50 41.5" stroke="#fdba74" stroke-width="1.5" />
+    </g>
+    <text x="68" y="42" fill="#fb923c" font-size="12.5" font-weight="bold">LENGUAJES &amp; ENTORNO</text>
+    <text x="804" y="41" fill="#6e7681" font-size="9.5" text-anchor="end">DEV STACK</text>
+    <line x1="36" y1="54" x2="804" y2="54" stroke="url(#lineOrange)" stroke-width="1.2" />
+
+    
+    
+    <rect x="63" y="70" width="58" height="58" rx="12" fill="none" stroke="url(#pyBorder)" stroke-width="2.4" opacity="0.34" filter="url(#tileGlow)" />
+    <rect x="63" y="70" width="58" height="58" rx="12" fill="#121821" stroke="url(#pyBorder)" stroke-width="1.4" />
+    <g transform="translate(76.6, 83.6) scale(1.28)">
+      <path d="M11.9 2C7.8 2 8.1 3.8 8.1 3.8V5.7H12V6.3H6.5C6.5 6.3 3.9 6 3.9 10.2C3.9 14.3 6.2 14.2 6.2 14.2H7.6V12.2C7.6 12.2 7.5 9.9 9.9 9.9H13.8C13.8 9.9 16 9.9 16 7.8V4.2C16 4.2 16.3 2 11.9 2Z" fill="#3b82f6" />
+      <circle cx="9.7" cy="4" r="0.85" fill="#121821" />
+      <path d="M12.1 22C16.2 22 15.9 20.2 15.9 20.2V18.3H12V17.7H17.5C17.5 17.7 20.1 18 20.1 13.8C20.1 9.7 17.8 9.8 17.8 9.8H16.4V11.8C16.4 11.8 16.5 14.1 14.1 14.1H10.2C10.2 14.1 8 14.1 8 16.2V19.8C8 19.8 7.7 22 12.1 22Z" fill="#facc15" />
+      <circle cx="14.3" cy="20" r="0.85" fill="#121821" />
+    </g>
+    <text x="92" y="145" fill="#94a3b8" font-size="9.5" text-anchor="middle">Python</text>
+
+    
+    <rect x="145" y="70" width="58" height="58" rx="12" fill="none" stroke="#f97316" stroke-width="2.4" opacity="0.34" filter="url(#tileGlow)" />
+    <rect x="145" y="70" width="58" height="58" rx="12" fill="#121821" stroke="#f97316" stroke-width="1.4" stroke-opacity="0.88" />
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 171.5 95 C 168 91.5 174.5 89 171.5 84.5" stroke="#f97316" stroke-width="2" />
+      <path d="M 175.5 94.5 C 173 91.5 177.5 89.5 175.5 86.2" stroke="#fb923c" stroke-width="1.7" />
+      <ellipse cx="173" cy="97.5" rx="7" ry="1.8" stroke="#cbd5e1" stroke-width="1.6" fill="#60a5fa" fill-opacity="0.22" />
+      <path d="M 166 97.5 V 104 C 166 108.5 180 108.5 180 104 V 97.5" stroke="#cbd5e1" stroke-width="1.6" fill="#38bdf8" fill-opacity="0.14" />
+      <path d="M 180 99 C 185 98.5 185.5 104 180 104.5" stroke="#cbd5e1" stroke-width="1.6" />
+      <path d="M 165.5 107.8 C 169 110.2 177 110.2 180.5 107.8" stroke="#94a3b8" stroke-width="1.4" />
+      <path d="M 163 110 C 168 113.5 178 113.5 183 110" stroke="#60a5fa" stroke-width="1.6" />
+    </g>
+    <text x="174" y="145" fill="#94a3b8" font-size="9.5" text-anchor="middle">Java</text>
+
+    
+    <rect x="227" y="70" width="58" height="58" rx="12" fill="none" stroke="#0ea5e9" stroke-width="2.4" opacity="0.34" filter="url(#tileGlow)" />
+    <rect x="227" y="70" width="58" height="58" rx="12" fill="#121821" stroke="#0ea5e9" stroke-width="1.4" stroke-opacity="0.88" />
+    <g fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="round">
+      <ellipse cx="256" cy="89" rx="12" ry="4.4" fill="#38bdf8" fill-opacity="0.28" />
+      <path d="M 244 89 V 107 A 12 4.4 0 0 0 268 107 V 89" fill="#0ea5e9" fill-opacity="0.14" />
+      <path d="M 244 95 A 12 4.4 0 0 0 268 95" />
+      <path d="M 244 101 A 12 4.4 0 0 0 268 101" />
+    </g>
+    <text x="256" y="145" fill="#94a3b8" font-size="9.5" text-anchor="middle">SQL</text>
+
+    
+    <rect x="309" y="70" width="58" height="58" rx="12" fill="none" stroke="#38bdf8" stroke-width="2.4" opacity="0.34" filter="url(#tileGlow)" />
+    <rect x="309" y="70" width="58" height="58" rx="12" fill="#121821" stroke="#38bdf8" stroke-width="1.4" stroke-opacity="0.88" />
+    <g transform="translate(323, 84) scale(1.25)">
+      <path d="M 2.5 16 L 17.5 2.5 V 7.5 L 5.4 18.4 L 2.5 16 Z" fill="#0284c7" />
+      <path d="M 2.5 8 L 5.4 5.6 L 17.5 16.5 V 21.5 L 2.5 8 Z" fill="#38bdf8" />
+      <path d="M 17.5 2.5 L 22 4.6 V 19.4 L 17.5 21.5 V 2.5 Z" fill="#0ea5e9" />
+    </g>
+    <text x="338" y="145" fill="#94a3b8" font-size="9.5" text-anchor="middle">VS Code</text>
+
+    
+    <rect x="391" y="70" width="58" height="58" rx="12" fill="none" stroke="url(#ijBorder)" stroke-width="2.4" opacity="0.34" filter="url(#tileGlow)" />
+    <rect x="391" y="70" width="58" height="58" rx="12" fill="#121821" stroke="url(#ijBorder)" stroke-width="1.4" />
+    <g>
+      <polygon points="403,84 416,80 414,96 401,93" fill="#fe2857" />
+      <polygon points="401,105 414,106 411,117 404,113" fill="#f97316" />
+      <polygon points="423,80 439,85 436,102 422,95" fill="#087cfa" />
+      <polygon points="424,100 439,106 433,117 420,113" fill="#6b57ff" />
+      <rect x="408" y="87" width="24" height="24" fill="#090c10" />
+      <text x="411.5" y="101.5" fill="#ffffff" font-size="11.5" font-weight="bold">IJ</text>
+      <line x1="411.5" y1="106.5" x2="421" y2="106.5" stroke="#ffffff" stroke-width="2" />
+    </g>
+    <text x="420" y="145" fill="#94a3b8" font-size="9.5" text-anchor="middle">IntelliJ</text>
+
+    
+    <rect x="473" y="70" width="58" height="58" rx="12" fill="none" stroke="#f05032" stroke-width="2.4" opacity="0.34" filter="url(#tileGlow)" />
+    <rect x="473" y="70" width="58" height="58" rx="12" fill="#121821" stroke="#f05032" stroke-width="1.4" stroke-opacity="0.88" />
+    <g>
+      <rect x="490" y="87" width="24" height="24" rx="3.5" fill="#f05032" transform="rotate(45 502 99)" />
+      <g stroke="#ffffff" stroke-width="2.1" stroke-linecap="round">
+        <line x1="497.5" y1="89.5" x2="502" y2="94" />
+        <line x1="502" y1="94" x2="502" y2="106" />
+        <line x1="502" y1="95.5" x2="507.5" y2="101" />
+      </g>
+      <circle cx="502" cy="94" r="2.3" fill="#ffffff" />
+      <circle cx="502" cy="106" r="2.3" fill="#ffffff" />
+      <circle cx="507.5" cy="101" r="2.3" fill="#ffffff" />
+    </g>
+    <text x="502" y="145" fill="#94a3b8" font-size="9.5" text-anchor="middle">Git</text>
+
+    
+    <rect x="555" y="70" width="58" height="58" rx="12" fill="none" stroke="#94a3b8" stroke-width="2.4" opacity="0.30" filter="url(#tileGlow)" />
+    <rect x="555" y="70" width="58" height="58" rx="12" fill="#121821" stroke="#94a3b8" stroke-width="1.4" stroke-opacity="0.82" />
+    <g transform="translate(568.6, 83.6) scale(1.28)">
+      <path fill="#e6edf3" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+    </g>
+    <text x="584" y="145" fill="#94a3b8" font-size="9.5" text-anchor="middle">GitHub</text>
+
+    
+    <rect x="637" y="70" width="58" height="58" rx="12" fill="none" stroke="#3b82f6" stroke-width="2.4" opacity="0.34" filter="url(#tileGlow)" />
+    <rect x="637" y="70" width="58" height="58" rx="12" fill="#121821" stroke="#3b82f6" stroke-width="1.4" stroke-opacity="0.88" />
+    <g>
+      <polygon points="654,86 684,86 678,112 648,112" fill="#3b82f6" stroke="#93c5fd" stroke-width="1.1" stroke-linejoin="round" />
+      <path d="M 659 93.5 L 667 99 L 657 104.5" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      <line x1="667.5" y1="105" x2="674.5" y2="105" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round" />
+    </g>
+    <text x="666" y="145" fill="#94a3b8" font-size="9.5" text-anchor="middle">PowerShell</text>
+
+    
+    <rect x="719" y="70" width="58" height="58" rx="12" fill="none" stroke="#00a4ef" stroke-width="2.4" opacity="0.34" filter="url(#tileGlow)" />
+    <rect x="719" y="70" width="58" height="58" rx="12" fill="#121821" stroke="#00a4ef" stroke-width="1.4" stroke-opacity="0.88" />
+    <g fill="#0ea5e9">
+      <path d="M 734 88.2 L 746.2 86.4 V 97.8 H 734 Z" />
+      <path d="M 748.6 86 L 762 84 V 97.8 H 748.6 Z" />
+      <path d="M 734 100.2 H 746.2 V 111.6 L 734 109.8 Z" />
+      <path d="M 748.6 100.2 H 762 V 114 L 748.6 112 Z" />
+    </g>
+    <text x="748" y="145" fill="#94a3b8" font-size="9.5" text-anchor="middle">Windows</text>
+
+    
+    <rect x="55" y="160" width="146" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="66" cy="176" r="2.2" fill="#f97316" />
+    <text x="75" y="180" fill="#e6edf3" font-size="10.5" font-weight="bold">PYTHON</text>
+    <rect x="129" y="164" width="68" height="24" rx="4" fill="#f97316" fill-opacity="0.16" stroke="#f97316" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="163" y="179.5" fill="#fdba74" font-size="10" font-weight="600" text-anchor="middle">SCRIPTS</text>
+
+    <rect x="213" y="160" width="168" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="224" cy="176" r="2.2" fill="#f97316" />
+    <text x="233" y="180" fill="#e6edf3" font-size="10.5" font-weight="bold">JAVA</text>
+    <rect x="275" y="164" width="102" height="24" rx="4" fill="#f97316" fill-opacity="0.16" stroke="#f97316" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="326" y="179.5" fill="#fdba74" font-size="10" font-weight="600" text-anchor="middle">POO &amp; LÓGICA</text>
+
+    <rect x="393" y="160" width="172" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="404" cy="176" r="2.2" fill="#f97316" />
+    <text x="413" y="180" fill="#e6edf3" font-size="10.5" font-weight="bold">SQL</text>
+    <rect x="449" y="164" width="112" height="24" rx="4" fill="#f97316" fill-opacity="0.16" stroke="#f97316" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="505" y="179.5" fill="#fdba74" font-size="10" font-weight="600" text-anchor="middle">BASES DE DATOS</text>
+
+    <rect x="577" y="160" width="208" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="588" cy="176" r="2.2" fill="#f97316" />
+    <text x="597" y="180" fill="#e6edf3" font-size="10.5" font-weight="bold">GIT &amp; GITHUB</text>
+    <rect x="693" y="164" width="88" height="24" rx="4" fill="#f97316" fill-opacity="0.16" stroke="#f97316" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="737" y="179.5" fill="#fdba74" font-size="10" font-weight="600" text-anchor="middle">VERSIONADO</text>
+
+    
+    <line x1="36" y1="212" x2="804" y2="212" stroke="#21262d" stroke-width="1" />
+
+    
+    
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g filter="url(#iconGlow)" stroke="#38bdf8" stroke-width="2.4">
+        <animate attributeName="opacity" values="0.32;0.95;0.32" dur="3.2s" begin="0.8s" repeatCount="indefinite" />
+        <path d="M 46 224.5 Q 41 228.5 36.5 229 C 36.5 237.5 40 243 46 246.5 C 52 243 55.5 237.5 55.5 229 Q 51 228.5 46 224.5 Z" />
+      </g>
+      <path d="M 46 224.5 Q 41 228.5 36.5 229 C 36.5 237.5 40 243 46 246.5 C 52 243 55.5 237.5 55.5 229 Q 51 228.5 46 224.5 Z" stroke="#38bdf8" stroke-width="1.5" fill="#0ea5e9" fill-opacity="0.1" />
+      <path d="M 42.5 235.5 L 45 238 L 49.8 232.5" stroke="#7dd3fc" stroke-width="1.7" />
+    </g>
+    <text x="68" y="240" fill="#38bdf8" font-size="12.5" font-weight="bold">CIBERSEGURIDAD &amp; BLUE TEAM</text>
+    <text x="804" y="239" fill="#6e7681" font-size="9.5" text-anchor="end">DEFENSA</text>
+    <line x1="36" y1="252" x2="804" y2="252" stroke="url(#lineCyan)" stroke-width="1.2" />
+
+    
+    <rect x="93" y="268" width="232" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="104" cy="284" r="2.2" fill="#38bdf8" />
+    <text x="113" y="288" fill="#e6edf3" font-size="10.5" font-weight="bold">BLUE TEAM</text>
+    <rect x="187" y="272" width="134" height="24" rx="4" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="254" y="287.5" fill="#7dd3fc" font-size="10" font-weight="600" text-anchor="middle">ENFOQUE DEFENSIVO</text>
+
+    <rect x="337" y="268" width="196" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="348" cy="284" r="2.2" fill="#38bdf8" />
+    <text x="357" y="288" fill="#e6edf3" font-size="10.5" font-weight="bold">SIEM</text>
+    <rect x="401" y="272" width="128" height="24" rx="4" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="465" y="287.5" fill="#7dd3fc" font-size="10" font-weight="600" text-anchor="middle">LOGS &amp; MONITOREO</text>
+
+    <rect x="545" y="268" width="202" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="556" cy="284" r="2.2" fill="#38bdf8" />
+    <text x="565" y="288" fill="#e6edf3" font-size="10.5" font-weight="bold">PENTESTING</text>
+    <rect x="647" y="272" width="96" height="24" rx="4" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="695" y="287.5" fill="#7dd3fc" font-size="10" font-weight="600" text-anchor="middle">FUNDAMENTOS</text>
+
+    
+    <rect x="117" y="310" width="324" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="128" cy="326" r="2.2" fill="#38bdf8" />
+    <text x="137" y="330" fill="#e6edf3" font-size="10.5" font-weight="bold">GESTIÓN DE RIESGOS</text>
+    <rect x="273" y="314" width="164" height="24" rx="4" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="355" y="329.5" fill="#7dd3fc" font-size="10" font-weight="600" text-anchor="middle">TRIADA CIA · PII/SPII</text>
+
+    <rect x="453" y="310" width="270" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="464" cy="326" r="2.2" fill="#38bdf8" />
+    <text x="473" y="330" fill="#e6edf3" font-size="10.5" font-weight="bold">REDES &amp; SEGURIDAD</text>
+    <rect x="603" y="314" width="116" height="24" rx="4" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="661" y="329.5" fill="#7dd3fc" font-size="10" font-weight="600" text-anchor="middle">BASES EN CURSO</text>
+
+    
+    <line x1="36" y1="362" x2="804" y2="362" stroke="#21262d" stroke-width="1" />
+
+    
+    
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g filter="url(#iconGlow)" stroke="#facc15" stroke-width="2.2">
+        <animate attributeName="opacity" values="0.32;0.95;0.32" dur="3.2s" begin="1.6s" repeatCount="indefinite" />
+        <rect x="40" y="379.5" width="12" height="12" rx="2.2" />
+        <path d="M 43.5 379.5 V 376 M 48.5 379.5 V 376 M 43.5 391.5 V 395 M 48.5 391.5 V 395 M 40 383 H 36.5 M 40 388 H 36.5 M 52 383 H 55.5 M 52 388 H 55.5" />
+      </g>
+      <path d="M 43.5 379.5 V 376 M 48.5 379.5 V 376 M 43.5 391.5 V 395 M 48.5 391.5 V 395 M 40 383 H 36.5 M 40 388 H 36.5 M 52 383 H 55.5 M 52 388 H 55.5" stroke="#facc15" stroke-width="1.4" />
+      <rect x="40" y="379.5" width="12" height="12" rx="2.2" stroke="#fde047" stroke-width="1.5" fill="#facc15" fill-opacity="0.1" />
+      <circle cx="46" cy="385.5" r="2.2" fill="#fde047" stroke="none" />
+    </g>
+    <text x="68" y="390" fill="#facc15" font-size="12.5" font-weight="bold">IA LOCAL &amp; LABORATORIO</text>
+    <text x="804" y="389" fill="#6e7681" font-size="9.5" text-anchor="end">LOCAL LLM</text>
+    <line x1="36" y1="402" x2="804" y2="402" stroke="url(#lineYellow)" stroke-width="1.2" />
+
+    
+    <rect x="81" y="418" width="206" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="92" cy="434" r="2.2" fill="#facc15" />
+    <text x="101" y="438" fill="#e6edf3" font-size="10.5" font-weight="bold">OLLAMA</text>
+    <rect x="157" y="422" width="126" height="24" rx="4" fill="#facc15" fill-opacity="0.16" stroke="#facc15" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="220" y="437.5" fill="#fde047" font-size="10" font-weight="600" text-anchor="middle">DESPLIEGUE LOCAL</text>
+
+    <rect x="299" y="418" width="196" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="310" cy="434" r="2.2" fill="#facc15" />
+    <text x="319" y="438" fill="#e6edf3" font-size="10.5" font-weight="bold">MODELFILE</text>
+    <rect x="395" y="422" width="96" height="24" rx="4" fill="#facc15" fill-opacity="0.16" stroke="#facc15" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="443" y="437.5" fill="#fde047" font-size="10" font-weight="600" text-anchor="middle">CONFIG. LLM</text>
+
+    <rect x="507" y="418" width="252" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="518" cy="434" r="2.2" fill="#facc15" />
+    <text x="527" y="438" fill="#e6edf3" font-size="10.5" font-weight="bold">AI SECURITY</text>
+    <rect x="615" y="422" width="140" height="24" rx="4" fill="#facc15" fill-opacity="0.16" stroke="#facc15" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="685" y="437.5" fill="#fde047" font-size="10" font-weight="600" text-anchor="middle">PRIVACIDAD OFFLINE</text>
+
+    
+    <rect x="135" y="460" width="272" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="146" cy="476" r="2.2" fill="#facc15" />
+    <text x="155" y="480" fill="#e6edf3" font-size="10.5" font-weight="bold">BENCHMARKING CPU</text>
+    <rect x="277" y="464" width="126" height="24" rx="4" fill="#facc15" fill-opacity="0.16" stroke="#facc15" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="340" y="479.5" fill="#fde047" font-size="10" font-weight="600" text-anchor="middle">LÍMITES 8 GB RAM</text>
+
+    <rect x="419" y="460" width="286" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="430" cy="476" r="2.2" fill="#facc15" />
+    <text x="439" y="480" fill="#e6edf3" font-size="10.5" font-weight="bold">DOCUMENTACIÓN LAB</text>
+    <rect x="567" y="464" width="134" height="24" rx="4" fill="#facc15" fill-opacity="0.16" stroke="#facc15" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="634" y="479.5" fill="#fde047" font-size="10" font-weight="600" text-anchor="middle">PORTAFOLIO GITHUB</text>
+
+    
+    <line x1="36" y1="512" x2="804" y2="512" stroke="#21262d" stroke-width="1" />
+
+    
+    
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g filter="url(#iconGlow)" stroke="#10b981" stroke-width="2.2">
+        <animate attributeName="opacity" values="0.32;0.95;0.32" dur="3.2s" begin="2.4s" repeatCount="indefinite" />
+        <path d="M 46 527.5 L 56.5 533 L 46 538.5 L 35.5 533 Z" />
+        <path d="M 39.5 535.5 V 541 C 42 544 50 544 52.5 541 V 535.5" />
+      </g>
+      <path d="M 46 527.5 L 56.5 533 L 46 538.5 L 35.5 533 Z" stroke="#34d399" stroke-width="1.5" fill="#10b981" fill-opacity="0.12" />
+      <path d="M 39.5 535.5 V 541 C 42 544 50 544 52.5 541 V 535.5" stroke="#6ee7b7" stroke-width="1.4" />
+      <line x1="55.5" y1="533.5" x2="55.5" y2="540.5" stroke="#34d399" stroke-width="1.4" />
+      <circle cx="55.5" cy="541.5" r="1.3" fill="#6ee7b7" stroke="none" />
+    </g>
+    <text x="68" y="540" fill="#34d399" font-size="12.5" font-weight="bold">FORMACIÓN &amp; CERTIFICACIONES</text>
+    <text x="804" y="539" fill="#6e7681" font-size="9.5" text-anchor="end">PROGRESO</text>
+    <line x1="36" y1="552" x2="804" y2="552" stroke="url(#lineGreen)" stroke-width="1.2" />
+
+    
+    <rect x="126" y="568" width="322" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="137" cy="584" r="2.2" fill="#10b981" />
+    <text x="146" y="588" fill="#e6edf3" font-size="10.5" font-weight="bold">GOOGLE CYBERSECURITY</text>
+    <rect x="298" y="572" width="146" height="24" rx="4" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="371" y="587.5" fill="#6ee7b7" font-size="10" font-weight="600" text-anchor="middle">COURSERA · EN CURSO</text>
+
+    <rect x="460" y="568" width="254" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="471" cy="584" r="2.2" fill="#10b981" />
+    <text x="480" y="588" fill="#e6edf3" font-size="10.5" font-weight="bold">ESTUD-IA 2026</text>
+    <rect x="582" y="572" width="128" height="24" rx="4" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="646" y="587.5" fill="#6ee7b7" font-size="10" font-weight="600" text-anchor="middle">NODO EAFIT · 60H</text>
+
+    
+    <rect x="164" y="610" width="272" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="175" cy="626" r="2.2" fill="#10b981" />
+    <text x="184" y="630" fill="#e6edf3" font-size="10.5" font-weight="bold">CISCO NETACAD</text>
+    <rect x="286" y="614" width="146" height="24" rx="4" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="359" y="629.5" fill="#6ee7b7" font-size="10" font-weight="600" text-anchor="middle">PYTHON ESSENTIALS 1</text>
+
+    <rect x="448" y="610" width="228" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="459" cy="626" r="2.2" fill="#10b981" />
+    <text x="468" y="630" fill="#e6edf3" font-size="10.5" font-weight="bold">DRAGONJAR</text>
+    <rect x="544" y="614" width="128" height="24" rx="4" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="608" y="629.5" fill="#6ee7b7" font-size="10" font-weight="600" text-anchor="middle">INTRO PENTESTING</text>
+  </g>
+</svg>
