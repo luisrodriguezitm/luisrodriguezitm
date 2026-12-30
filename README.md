@@ -17,6 +17,6 @@ Me apasiona la ciberseguridad desde dos frentes: la **operación defensiva** (mo
 </p>
 
 <p align="center">
-  <img src="cyber-footer.svg?v=9" alt="Disponible para prácticas en Ciberseguridad · Medellín, CO" width="100%" />
+  <img src="cyber-footer.svg" alt="Disponible para prácticas en Ciberseguridad · Medellín, CO" width="100%" />
 </p>
 
