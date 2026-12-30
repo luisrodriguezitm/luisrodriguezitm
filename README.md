@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="cyber-banner.svg" alt="Banner de ciberseguridad de Luis Ángel Rodríguez" width="100%" />
+  <img src="cyber-banner.svg" alt="Banner de ciberseguridad de Luis Ángel Rodríguez" width="100%" /><img src="cyber-typing.svg" alt="Frases animadas de ciberseguridad" width="100%" />
 </p>
 <p align="center">
   <img src="cyber-typing.svg" alt="Frases animadas de ciberseguridad" width="100%" />
