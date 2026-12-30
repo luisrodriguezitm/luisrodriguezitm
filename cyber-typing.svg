@@ -1,1 +1,134 @@
-tre
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="96" viewBox="0 0 840 96">
+  <defs>
+    
+    <linearGradient id="rootGradL" gradientUnits="userSpaceOnUse" x1="30" y1="16" x2="180" y2="80">
+      <stop offset="0%" stop-color="#1d4ed8" />
+      <stop offset="55%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#00f0ff" />
+    </linearGradient>
+
+    <linearGradient id="rootGradR" gradientUnits="userSpaceOnUse" x1="660" y1="16" x2="810" y2="80">
+      <stop offset="0%" stop-color="#00f0ff" />
+      <stop offset="45%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+
+    
+    <linearGradient id="lineGrad" gradientUnits="userSpaceOnUse" x1="194" y1="68" x2="646" y2="68">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.1" />
+      <stop offset="50%" stop-color="#00f0ff" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.1" />
+    </linearGradient>
+
+    
+    <linearGradient id="textGrad" gradientUnits="userSpaceOnUse" x1="220" y1="36" x2="630" y2="54">
+      <stop offset="0%" stop-color="#bae6fd" />
+      <stop offset="55%" stop-color="#7dd3fc" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    
+    <filter id="pulseGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="cursorGlow" x="-80%" y="-50%" width="260%" height="200%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    
+    <clipPath id="typeClip">
+      <rect x="220" y="24" width="0" height="40">
+        <animate attributeName="width" dur="18s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.122;0.261;0.317;0.333;0.444;0.589;0.650;0.667;0.778;0.922;0.983;1" values="0;412;412;0;0;362;362;0;0;362;362;0;0" />
+      </rect>
+    </clipPath>
+  </defs>
+
+  
+  <rect x="1" y="1" width="838" height="94" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+
+  
+  <g fill="none" stroke="url(#rootGradL)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.88">
+    <path d="M 180 48 L 32 48" />
+    <path d="M 156 48 L 136 28 L 76 28" />
+    <path d="M 118 48 L 106 36 L 54 36" />
+    <path d="M 172 48 L 156 18 L 114 18" />
+    <path d="M 156 48 L 136 68 L 76 68" />
+    <path d="M 118 48 L 106 60 L 54 60" />
+    <path d="M 172 48 L 156 78 L 114 78" />
+  </g>
+
+  
+  <g fill="none" stroke="url(#rootGradR)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.88">
+    <path d="M 660 48 L 808 48" />
+    <path d="M 684 48 L 704 28 L 764 28" />
+    <path d="M 722 48 L 734 36 L 786 36" />
+    <path d="M 668 48 L 684 18 L 726 18" />
+    <path d="M 684 48 L 704 68 L 764 68" />
+    <path d="M 722 48 L 734 60 L 786 60" />
+    <path d="M 668 48 L 684 78 L 726 78" />
+  </g>
+
+  
+  <g fill="none" stroke="#e0f2fe" stroke-width="2" stroke-linecap="round" filter="url(#pulseGlow)">
+    <path d="M 180 48 L 32 48" stroke-dasharray="16 170">
+      <animate attributeName="stroke-dashoffset" from="16" to="-170" dur="2.6s" begin="0s" repeatCount="indefinite" />
+    </path>
+    <path d="M 156 48 L 136 28 L 76 28" stroke-dasharray="14 140">
+      <animate attributeName="stroke-dashoffset" from="14" to="-140" dur="3.1s" begin="0.8s" repeatCount="indefinite" />
+    </path>
+    <path d="M 156 48 L 136 68 L 76 68" stroke-dasharray="14 140">
+      <animate attributeName="stroke-dashoffset" from="14" to="-140" dur="2.9s" begin="1.4s" repeatCount="indefinite" />
+    </path>
+    <path d="M 660 48 L 808 48" stroke-dasharray="16 170">
+      <animate attributeName="stroke-dashoffset" from="16" to="-170" dur="2.6s" begin="0.3s" repeatCount="indefinite" />
+    </path>
+    <path d="M 684 48 L 704 28 L 764 28" stroke-dasharray="14 140">
+      <animate attributeName="stroke-dashoffset" from="14" to="-140" dur="3.1s" begin="1.1s" repeatCount="indefinite" />
+    </path>
+    <path d="M 684 48 L 704 68 L 764 68" stroke-dasharray="14 140">
+      <animate attributeName="stroke-dashoffset" from="14" to="-140" dur="2.9s" begin="1.7s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  
+  <g fill="url(#rootGradL)">
+    <circle cx="32" cy="48" r="2.4" /><circle cx="76" cy="28" r="2" /><circle cx="54" cy="36" r="2" />
+    <circle cx="114" cy="18" r="2" /><circle cx="76" cy="68" r="2" /><circle cx="54" cy="60" r="2" />
+    <circle cx="114" cy="78" r="2" />
+    <circle cx="180" cy="48" r="3" fill="#00f0ff" filter="url(#pulseGlow)" />
+  </g>
+  <g fill="url(#rootGradR)">
+    <circle cx="808" cy="48" r="2.4" /><circle cx="764" cy="28" r="2" /><circle cx="786" cy="36" r="2" />
+    <circle cx="726" cy="18" r="2" /><circle cx="764" cy="68" r="2" /><circle cx="786" cy="60" r="2" />
+    <circle cx="726" cy="78" r="2" />
+    <circle cx="660" cy="48" r="3" fill="#00f0ff" filter="url(#pulseGlow)" />
+  </g>
+
+  
+  <line x1="194" y1="68" x2="646" y2="68" stroke="url(#lineGrad)" stroke-width="1.3" />
+
+  
+  <text x="200" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace" font-size="18" font-weight="bold" fill="#00f0ff" filter="url(#pulseGlow)">&gt;</text>
+
+  
+  <g clip-path="url(#typeClip)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace" font-size="17" font-weight="600" fill="url(#textGrad)">
+    <text x="220" y="51" opacity="1">La seguridad no se nota, hasta que falla.<animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.332;0.333;1" values="1;1;0;0" /></text>
+    <text x="220" y="51" opacity="0">Detrás de cada dato hay una persona.<animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.333;0.666;1" values="0;1;1;0" /></text>
+    <text x="220" y="51" opacity="0">Blue Team · Código · IA en seguridad<animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.666;0.999;1" values="0;0;1;0" /></text>
+  </g>
+
+  
+  <rect x="223" y="36" width="10" height="19" rx="1.5" fill="#00f0ff" filter="url(#cursorGlow)">
+    <animate attributeName="x" dur="18s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.122;0.261;0.317;0.333;0.444;0.589;0.650;0.667;0.778;0.922;0.983;1" values="223;635;635;223;223;585;585;223;223;585;585;223;223" />
+    <animate attributeName="opacity" dur="0.85s" repeatCount="indefinite" keyTimes="0;0.49;0.51;0.98;1" values="1;1;0.08;0.08;1" />
+  </rect>
+</svg>
