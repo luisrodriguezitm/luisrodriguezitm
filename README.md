@@ -2,7 +2,7 @@
   <img src="cyber-banner-v4.svg?v=2" alt="Banner de ciberseguridad de Luis Ángel Rodríguez" width="100%" />
 </p>
 
-## Hola, soy Luis Ángel Rodríguez
+## Hola, 👋
 
 **Estudiante de Ingeniería de Sistemas (5.° semestre) — ITM | Medellín, Colombia | 
 
