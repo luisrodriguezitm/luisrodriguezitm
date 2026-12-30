@@ -1,10 +1,6 @@
 <p align="center">
-  <img src="cyber-banner.svg" alt="Banner de ciberseguridad de Luis Ángel Rodríguez" width="100%" /><img src="cyber-typing.svg" alt="Frases animadas de ciberseguridad" width="100%" />
+  <img src="cyber-banner.svg" alt="Banner de ciberseguridad de Luis Ángel Rodríguez" width="100%" />
 </p>
-<p align="center">
-  <img src="cyber-typing.svg" alt="Frases animadas de ciberseguridad" width="100%" />
-</p>
-
  Hola, soy Luis Ángel Rodríguez 
 
 **Estudiante de Ingeniería de Sistemas (5.° semestre) — ITM | Medellín, Colombia | 22 años**
