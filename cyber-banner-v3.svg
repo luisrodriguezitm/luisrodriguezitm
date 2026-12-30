@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="330" viewBox="0 0 840 330">
+  <defs>
+    <pattern id="hex7" width="36" height="21" patternUnits="userSpaceOnUse">
+      <path d="M 0 10.5 L 6 0 L 18 0 L 24 10.5 L 18 21 M 24 10.5 L 36 10.5 M 0 10.5 L 6 21" fill="none" stroke="#38bdf8" stroke-width="0.55" stroke-opacity="0.065" />
+    </pattern>
+
+    <clipPath id="cardClip7">
+      <rect x="2" y="2" width="836" height="326" rx="11" />
+    </clipPath>
+
+    <linearGradient id="topAccent7" gradientUnits="userSpaceOnUse" x1="80" y1="0" x2="760" y2="0">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0" />
+      <stop offset="30%" stop-color="#38bdf8" stop-opacity="0.88" />
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.98" />
+      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="coreAura7" cx="50%" cy="32%" r="34%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.22" />
+      <stop offset="48%" stop-color="#10b981" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="shieldRim7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+
+    
+    <linearGradient id="nameSheen7" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="140" y2="0" spreadMethod="pad">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="28%" stop-color="#7dd3fc" stop-opacity="0.62" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="72%" stop-color="#7dd3fc" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+      <animateTransform attributeName="gradientTransform" type="translate" dur="5.4s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.10;0.52;1" values="135 0;135 0;580 0;580 0" />
+    </linearGradient>
+
+    
+    <linearGradient id="tagSheen7" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="0" spreadMethod="pad">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="28%" stop-color="#7dd3fc" stop-opacity="0.58" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="72%" stop-color="#7dd3fc" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+      <animateTransform attributeName="gradientTransform" type="translate" dur="5.4s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.54;0.88;1" values="150 0;150 0;565 0;565 0" />
+    </linearGradient>
+
+    <filter id="glow7" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  
+  <rect x="1" y="1" width="838" height="328" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <g clip-path="url(#cardClip7)">
+    <rect x="2" y="2" width="836" height="326" fill="url(#hex7)" />
+    <rect x="2" y="2" width="836" height="326" fill="url(#coreAura7)" />
+    
+    <circle cx="420" cy="106" r="142" fill="none" stroke="#38bdf8" stroke-width="0.6" stroke-opacity="0.09" />
+    <circle cx="420" cy="106" r="210" fill="none" stroke="#38bdf8" stroke-width="0.6" stroke-opacity="0.05" />
+  </g>
+
+  <line x1="80" y1="1.5" x2="760" y2="1.5" stroke="url(#topAccent7)" stroke-width="1.8">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="3.8s" repeatCount="indefinite" />
+  </line>
+
+  
+  <g fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-linecap="round" opacity="0.5">
+    <path d="M 16 28 L 16 15 L 29 15" />
+    <path d="M 811 15 L 824 15 L 824 28" />
+    <path d="M 16 302 L 16 315 L 29 315" />
+    <path d="M 811 315 L 824 315 L 824 302" />
+  </g>
+
+  
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.4" letter-spacing="1.2" fill="#64748b">
+    <text x="38" y="34">SYS // ZERO-TRUST CORE</text>
+    <text x="802" y="34" text-anchor="end">MEDELLÍN, CO · UTC-5</text>
+  </g>
+
+  
+  <g>
+    <path d="M 52 58 L 36 58 L 36 158 L 52 158" fill="none" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.45" />
+    <rect x="36" y="58" width="262" height="100" rx="6" fill="#07111c" fill-opacity="0.65" stroke="#1e293b" stroke-width="0.9" />
+
+    <text x="54" y="77" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="1.2" fill="#7dd3fc">// FORMACIÓN · STACK</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8">
+      <circle cx="58" cy="96" r="2.5" fill="#38bdf8" />
+      <text x="68" y="99.5" fill="#e2e8f0">Google Cybersecurity</text>
+
+      <circle cx="58" cy="116" r="2.5" fill="#10b981" />
+      <text x="68" y="119.5" fill="#e2e8f0">Estud-IA · NODO EAFIT</text>
+
+      <circle cx="58" cy="136" r="2.5" fill="#fb923c" />
+      <text x="68" y="139.5" fill="#fdba74">Python · Java · SQL</text>
+    </g>
+
+    <text x="54" y="151" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.4" letter-spacing="0.9" fill="#475569">OLLAMA · OFFLINE READY</text>
+    
+    <g>
+      <rect x="256" y="143" width="3" height="8" rx="1" fill="#38bdf8">
+        <animate attributeName="height" values="4;9;4" dur="1.4s" repeatCount="indefinite" />
+        <animate attributeName="y" values="147;142;147" dur="1.4s" repeatCount="indefinite" />
+      </rect>
+      <rect x="262" y="141" width="3" height="10" rx="1" fill="#34d399">
+        <animate attributeName="height" values="10;4;10" dur="1.1s" repeatCount="indefinite" />
+        <animate attributeName="y" values="141;147;141" dur="1.1s" repeatCount="indefinite" />
+      </rect>
+      <rect x="268" y="144" width="3" height="7" rx="1" fill="#7dd3fc">
+        <animate attributeName="height" values="5;10;5" dur="1.6s" repeatCount="indefinite" />
+        <animate attributeName="y" values="146;141;146" dur="1.6s" repeatCount="indefinite" />
+      </rect>
+      <rect x="274" y="142" width="3" height="9" rx="1" fill="#10b981">
+        <animate attributeName="height" values="8;3;8" dur="1.3s" repeatCount="indefinite" />
+        <animate attributeName="y" values="143;148;143" dur="1.3s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    
+    <line x1="298" y1="106" x2="342" y2="106" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.34" stroke-dasharray="2 3" />
+    <circle cy="106" r="2.2" fill="#7dd3fc" opacity="0" filter="url(#glow7)">
+      <animate attributeName="cx" dur="2.7s" repeatCount="indefinite" values="298;340" />
+      <animate attributeName="opacity" dur="2.7s" repeatCount="indefinite" keyTimes="0;0.15;0.82;1" values="0;1;1;0" />
+    </circle>
+  </g>
+
+  
+  <g>
+    
+    <circle cx="420" cy="106" r="61" fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.24" stroke-dasharray="3 6" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="0 420 106" to="360 420 106" dur="28s" repeatCount="indefinite" />
+    </circle>
+
+    
+    <g transform="rotate(-26 420 106)">
+      <ellipse cx="420" cy="106" rx="82" ry="22" fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.24" />
+      <ellipse cx="420" cy="106" rx="82" ry="22" pathLength="100" fill="none" stroke="#7dd3fc" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="16 84" filter="url(#glow7)">
+        <animate attributeName="stroke-dashoffset" from="100" to="0" dur="4.2s" repeatCount="indefinite" />
+      </ellipse>
+    </g>
+
+    
+    <g transform="rotate(26 420 106)">
+      <ellipse cx="420" cy="106" rx="82" ry="22" fill="none" stroke="#10b981" stroke-width="1" stroke-opacity="0.24" />
+      <ellipse cx="420" cy="106" rx="82" ry="22" pathLength="100" fill="none" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="16 84" filter="url(#glow7)">
+        <animate attributeName="stroke-dashoffset" from="0" to="100" dur="5.1s" repeatCount="indefinite" />
+      </ellipse>
+    </g>
+
+    
+    <g>
+      <ellipse cx="420" cy="106" rx="76" ry="16" fill="none" stroke="#7dd3fc" stroke-width="0.9" stroke-opacity="0.2" />
+      <ellipse cx="420" cy="106" rx="76" ry="16" pathLength="100" fill="none" stroke="#e0f2fe" stroke-width="2" stroke-linecap="round" stroke-dasharray="12 88" filter="url(#glow7)">
+        <animate attributeName="stroke-dashoffset" from="100" to="0" dur="6.2s" repeatCount="indefinite" />
+      </ellipse>
+    </g>
+
+    
+    <circle cx="420" cy="106" r="24" fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0">
+      <animate attributeName="r" values="24;48" dur="3.6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.55;0" dur="3.6s" repeatCount="indefinite" />
+    </circle>
+
+    
+    <polygon points="420,79 443.4,92.5 443.4,119.5 420,133 396.6,119.5 396.6,92.5" fill="#07111c" stroke="url(#shieldRim7)" stroke-width="1.8" filter="url(#glow7)" />
+    <path d="M 420 90 Q 411 95.5 405.5 96.5 C 405.5 109.5 410.2 117.5 420 122.5 C 429.8 117.5 434.5 109.5 434.5 96.5 Q 429 95.5 420 90 Z" fill="#10b981" fill-opacity="0.16" stroke="#34d399" stroke-width="1.5" stroke-linejoin="round" />
+    <path d="M 414.5 106 L 418.2 109.8 L 426 101.8" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="stroke" values="#6ee7b7;#ffffff;#6ee7b7" dur="3.6s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  
+  <g>
+    
+    <line x1="498" y1="106" x2="542" y2="106" stroke="#10b981" stroke-width="1" stroke-opacity="0.34" stroke-dasharray="2 3" />
+    <circle cy="106" r="2.2" fill="#34d399" opacity="0" filter="url(#glow7)">
+      <animate attributeName="cx" dur="2.7s" begin="-1.35s" repeatCount="indefinite" values="500;542" />
+      <animate attributeName="opacity" dur="2.7s" begin="-1.35s" repeatCount="indefinite" keyTimes="0;0.15;0.82;1" values="0;1;1;0" />
+    </circle>
+
+    <path d="M 788 58 L 804 58 L 804 158 L 788 158" fill="none" stroke="#10b981" stroke-width="1.2" stroke-opacity="0.45" />
+    <rect x="542" y="58" width="262" height="100" rx="6" fill="#07111c" fill-opacity="0.65" stroke="#1e293b" stroke-width="0.9" />
+
+    <text x="560" y="77" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="1.2" fill="#34d399">// ESTADO · CONTACTO</text>
+
+    
+    <rect x="560" y="84" width="222" height="21" rx="10.5" fill="#10b981" fill-opacity="0.09" stroke="#10b981" stroke-opacity="0.38" stroke-width="0.9" />
+    <circle cx="573" cy="94.5" r="2.8" fill="#10b981" filter="url(#glow7)">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="583" y="97.8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8">
+      <tspan fill="#34d399" font-weight="bold">DISPONIBLE</tspan><tspan fill="#475569"> · </tspan><tspan fill="#94a3b8">PRÁCTICAS 2027</tspan>
+    </text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8">
+      <circle cx="564" cy="120" r="2.5" fill="#34d399" />
+      <text x="574" y="123.5" fill="#6ee7b7">local-ai-security-lab</text>
+
+      <circle cx="564" cy="140" r="2.5" fill="#7dd3fc" />
+      <text x="574" y="143.5" fill="#7dd3fc">in/luisrodriguezitm</text>
+    </g>
+    <text x="786" y="151" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.4" letter-spacing="0.9" fill="#475569">ITM · 5.° SEM.</text>
+  </g>
+
+  
+  <g>
+    <text x="420" y="213" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.45" fill="#f0f6fc">Luis Ángel Rodríguez</text>
+    <text x="420" y="213" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.45" fill="url(#nameSheen7)" filter="url(#glow7)" opacity="0">
+      <animate attributeName="opacity" dur="5.4s" repeatCount="indefinite" keyTimes="0;0.09;0.13;0.49;0.54;1" values="0;0;0.78;0.78;0;0" />Luis Ángel Rodríguez</text>
+    <text x="420" y="213" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.45" fill="url(#nameSheen7)" opacity="0">
+      <animate attributeName="opacity" dur="5.4s" repeatCount="indefinite" keyTimes="0;0.09;0.13;0.49;0.54;1" values="0;0;1;1;0;0" />Luis Ángel Rodríguez</text>
+
+    <text x="420" y="238" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.4">
+      <tspan fill="#94a3b8">Ingeniería de Sistemas</tspan><tspan fill="#38bdf8">  ·  </tspan><tspan fill="#7dd3fc">Blue Team</tspan><tspan fill="#38bdf8">  ·  </tspan><tspan fill="#34d399">AI Security</tspan>
+    </text>
+  </g>
+
+  
+  <line x1="34" y1="283" x2="96" y2="283" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.35" />
+  <circle cx="34" cy="283" r="2.2" fill="#38bdf8" />
+  <line x1="744" y1="283" x2="806" y2="283" stroke="#10b981" stroke-width="1" stroke-opacity="0.35" />
+  <circle cx="806" cy="283" r="2.2" fill="#10b981" />
+
+  <rect x="96" y="260" width="648" height="46" rx="10" fill="#07111c" stroke="#1e293b" stroke-width="1.2" />
+  <text x="255" y="287.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="bold" fill="#38bdf8">&gt;</text>
+  <text x="418" y="287.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#e2e8f0">Detrás de cada dato hay una persona.</text>
+  <text x="418" y="287.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="url(#tagSheen7)" filter="url(#glow7)" opacity="0">
+    <animate attributeName="opacity" dur="5.4s" repeatCount="indefinite" keyTimes="0;0.53;0.56;0.85;0.90;1" values="0;0;0.92;0.92;0;0" />Detrás de cada dato hay una persona.</text>
+  <rect x="570" y="276" width="6" height="14" rx="1" fill="#00f0ff">
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.48;0.5;0.98;1" dur="1.1s" repeatCount="indefinite" />
+  </rect>
+</svg>
