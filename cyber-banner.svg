@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="380" viewBox="0 0 820 380">
+  <rect x="1" y="1" width="818" height="378" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+
+  
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace" font-size="13" xml:space="preserve">
+    <text x="36" y="45" fill="#60a5fa">               .---.               </text>
+    <text x="36" y="60" fill="#60a5fa">          .---'     '---.          </text>
+    <text x="36" y="75" fill="#3b82f6">     .---'     .---.     '---.     </text>
+    <text x="36" y="90" fill="#3b82f6">    /     .---'     '---.     \    </text>
+    <text x="36" y="105"><tspan fill="#3b82f6">   |    /    </tspan><tspan fill="#7dd3fc">.-------.</tspan><tspan fill="#3b82f6">    \    |   </tspan></text>
+    <text x="36" y="120"><tspan fill="#3b82f6">   |   |    </tspan><tspan fill="#7dd3fc">/  .---.  \</tspan><tspan fill="#3b82f6">    |   |   </tspan></text>
+    <text x="36" y="135"><tspan fill="#3b82f6">   |   |    </tspan><tspan fill="#7dd3fc">| |     | |</tspan><tspan fill="#3b82f6">    |   |   </tspan></text>
+    <text x="36" y="150"><tspan fill="#3b82f6">   |   |    </tspan><tspan fill="#7dd3fc">| |     | |</tspan><tspan fill="#3b82f6">    |   |   </tspan></text>
+    <text x="36" y="165"><tspan fill="#3b82f6">   |   |  </tspan><tspan fill="#38bdf8">.-+---------+-. </tspan><tspan fill="#3b82f6"> |   |   </tspan></text>
+    <text x="36" y="180"><tspan fill="#3b82f6">   |   |  </tspan><tspan fill="#38bdf8">|:::::::::::::|</tspan><tspan fill="#3b82f6">  |   |   </tspan></text>
+    <text x="36" y="195"><tspan fill="#3b82f6">   |   |  </tspan><tspan fill="#38bdf8">|:::: </tspan><tspan fill="#e0f2fe">.-.</tspan><tspan fill="#38bdf8"> ::::|</tspan><tspan fill="#3b82f6">  |   |   </tspan></text>
+    <text x="36" y="210"><tspan fill="#3b82f6">   |   |  </tspan><tspan fill="#38bdf8">|:::: </tspan><tspan fill="#e0f2fe">(O)</tspan><tspan fill="#38bdf8"> ::::|</tspan><tspan fill="#3b82f6">  |   |   </tspan></text>
+    <text x="36" y="225"><tspan fill="#3b82f6">   |   |  </tspan><tspan fill="#38bdf8">|:::: </tspan><tspan fill="#e0f2fe">/_\</tspan><tspan fill="#38bdf8"> ::::|</tspan><tspan fill="#3b82f6">  |   |   </tspan></text>
+    <text x="36" y="240"><tspan fill="#3b82f6">   |   |  </tspan><tspan fill="#38bdf8">|:::::::::::::|</tspan><tspan fill="#3b82f6">  |   |   </tspan></text>
+    <text x="36" y="255"><tspan fill="#2563eb">   \   \  </tspan><tspan fill="#38bdf8">'-------------'</tspan><tspan fill="#2563eb">  /   /   </tspan></text>
+    <text x="36" y="270" fill="#2563eb">    \   \                 /   /    </text>
+    <text x="36" y="285" fill="#2563eb">     '.  '.             .'  .'     </text>
+    <text x="36" y="300" fill="#2563eb">       '-. '-._     _.-' .-'       </text>
+    <text x="36" y="315" fill="#1d4ed8">          '-._ '---' _.-'          </text>
+    <text x="36" y="330" fill="#1d4ed8">              '-. .-'              </text>
+    <text x="36" y="345" fill="#1d4ed8">                 '                 </text>
+  </g>
+
+  <line x1="340" y1="36" x2="340" y2="344" stroke="#21262d" stroke-width="1" />
+
+  
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace" font-size="12.5" xml:space="preserve">
+    <text x="372" y="56" fill="#38bdf8" font-weight="bold">luisrodriguezitm@github</text>
+    <text x="372" y="72" fill="#30363d">---------------------------------------------------</text>
+    <text x="372" y="91"><tspan fill="#60a5fa">. Carrera:</tspan><tspan fill="#484f58"> ................. </tspan><tspan fill="#c9d1d9">Ingeniería de Sistemas</tspan></text>
+    <text x="372" y="109"><tspan fill="#60a5fa">. Universidad:</tspan><tspan fill="#484f58"> ..................... </tspan><tspan fill="#c9d1d9">ITM (5.° sem.)</tspan></text>
+    <text x="372" y="127"><tspan fill="#60a5fa">. Ubicación:</tspan><tspan fill="#484f58"> ................... </tspan><tspan fill="#c9d1d9">Medellín, Colombia</tspan></text>
+    <text x="372" y="145"><tspan fill="#60a5fa">. Enfoque:</tspan><tspan fill="#484f58"> ................ </tspan><tspan fill="#c9d1d9">Blue Team &amp; AI Security</tspan></text>
+    <text x="372" y="163"><tspan fill="#60a5fa">. Lenguajes:</tspan><tspan fill="#484f58"> .................. </tspan><tspan fill="#c9d1d9">Python · Java · SQL</tspan></text>
+    <text x="372" y="181"><tspan fill="#60a5fa">. Entorno:</tspan><tspan fill="#484f58"> ................. </tspan><tspan fill="#c9d1d9">Ollama · Git · VS Code</tspan></text>
+
+    <text x="372" y="210" fill="#38bdf8" font-weight="bold">Formación</text>
+    <text x="372" y="226" fill="#30363d">---------------------------------------------------</text>
+    <text x="372" y="245"><tspan fill="#60a5fa">. Coursera:</tspan><tspan fill="#484f58"> ............ </tspan><tspan fill="#c9d1d9">Google Cybersecurity Cert.</tspan></text>
+    <text x="372" y="263"><tspan fill="#60a5fa">. Estud-IA:</tspan><tspan fill="#484f58"> ........... </tspan><tspan fill="#c9d1d9">Ciberseguridad · NODO EAFIT</tspan></text>
+
+    <text x="372" y="292" fill="#38bdf8" font-weight="bold">Contacto &amp; Proyectos</text>
+    <text x="372" y="308" fill="#30363d">---------------------------------------------------</text>
+    <text x="372" y="327"><tspan fill="#60a5fa">. GitHub:</tspan><tspan fill="#484f58"> ............. </tspan><tspan fill="#c9d1d9">github.com/luisrodriguezitm</tspan></text>
+    <text x="372" y="345"><tspan fill="#60a5fa">. Proyecto:</tspan><tspan fill="#484f58"> ................. </tspan><tspan fill="#c9d1d9">local-ai-security-lab</tspan></text>
+  </g>
+</svg>
