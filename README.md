@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="cyber-banner.svg?v=2" alt="Banner de ciberseguridad de Luis Ángel Rodríguez" width="100%" />
+  <img src="cyber-banner-v2.svg?v=2" alt="Banner de ciberseguridad de Luis Ángel Rodríguez" width="100%" />
 </p>
 
 ## Hola, soy Luis Ángel Rodríguez
